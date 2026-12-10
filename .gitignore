@@ -46,3 +46,9 @@ logs/*
 *.iml
 
 ryan_docs/
+
+# voice recordings and rendered talk video
+presentation/audio/
+presentation/video/
+*.m4a
+cida-talk*.mp4
